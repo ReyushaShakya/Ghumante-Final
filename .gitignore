@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+.expo-shared/
+android/
+ios/
+.vscode/
+*.log
+dist/
+build/
+package-lock.json
+yarn.lock
